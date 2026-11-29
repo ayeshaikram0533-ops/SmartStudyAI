@@ -7,7 +7,7 @@ import { getAI, getGenerativeModel, GoogleAIBackend, InferenceMode } from "fireb
 self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCvzgrCYMz4Rx9c_SwCm-6MWdriQdw34C4",
+  apiKey: "Enter your own key",
   authDomain: "smartstudy-ai-26e31.firebaseapp.com",
   projectId: "smartstudy-ai-26e31",
   storageBucket: "smartstudy-ai-26e31.firebasestorage.app",
